@@ -1,0 +1,43 @@
+{
+  "spotify": [
+    {
+      "id": 1,
+      "image": "/Musices Images/1.jpg",
+      "ssssss": "/Spotify Muisc/En Jannal.mp3",
+      "Name": "En Jannal Nilavukku"
+    },
+   
+    {
+      "id": 2,
+      "image": "/Musices Images/3.jpg",
+      "ssssss": "/Spotify Muisc/Kalyaana Thaen Nilaa.mp3",
+      "Name": "Kalyaana Thaen Nilaa"
+    },
+    {
+      "id": 3,
+      "image": "/Musices Images/4.jpg",
+      "ssssss": "/Spotify Muisc/Manasukkulle-Dhagam 2.mp3",
+      "Name": "Manasukkulle Dhagam"
+    },
+
+    {
+      "id": 4,
+      "image": "/Musices Images/5.jpg",
+      "ssssss": "/Spotify Muisc/Pallankuzhiyin.mp3",
+      "Name": "Pallankuzhiyin"
+    },
+  
+    {
+      "id": 5,
+      "image": "/Musices Images/7.webp",
+      "ssssss": "/Spotify Muisc/Sollathan-Ninaikiren-F.mp3",
+      "Name": "Sollathan Ninaikiren-"
+    },
+    {
+      "id": 6,
+      "image": "/Musices Images/8.webp",
+      "ssssss": "/Spotify Muisc/Thadakku-Thadakku 1.mp3",
+      "Name": "Thadakku Thadakku"
+    }
+  ]
+}
