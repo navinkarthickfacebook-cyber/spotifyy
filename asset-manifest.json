@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/navinkarthickfacebook-cyber/spotifyy.git/static/css/main.51c0b959.css",
+    "main.js": "/navinkarthickfacebook-cyber/spotifyy.git/static/js/main.031b03f6.js",
+    "static/js/488.fbe6a675.chunk.js": "/navinkarthickfacebook-cyber/spotifyy.git/static/js/488.fbe6a675.chunk.js",
+    "static/media/ChatGPT Image May 14, 2026, 04_00_34 AM.png": "/navinkarthickfacebook-cyber/spotifyy.git/static/media/ChatGPT Image May 14, 2026, 04_00_34 AM.8cd77c3b54a9d7ba79af.png",
+    "static/media/WhatsApp Image 2026-05-08 at 19.57.50 (1).jpeg": "/navinkarthickfacebook-cyber/spotifyy.git/static/media/WhatsApp Image 2026-05-08 at 19.57.50 (1).dd7fdb60ec154de9fea0.jpeg",
+    "static/media/logo.svg": "/navinkarthickfacebook-cyber/spotifyy.git/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/navinkarthickfacebook-cyber/spotifyy.git/index.html",
+    "main.51c0b959.css.map": "/navinkarthickfacebook-cyber/spotifyy.git/static/css/main.51c0b959.css.map",
+    "main.031b03f6.js.map": "/navinkarthickfacebook-cyber/spotifyy.git/static/js/main.031b03f6.js.map",
+    "488.fbe6a675.chunk.js.map": "/navinkarthickfacebook-cyber/spotifyy.git/static/js/488.fbe6a675.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.51c0b959.css",
+    "static/js/main.031b03f6.js"
+  ]
+}
